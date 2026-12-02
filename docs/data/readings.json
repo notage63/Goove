@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-11-01T22:57:22.268568+00:00",
-    "temperature": 21.5,
-    "temperature_c": 21.5,
-    "unit": "C",
-    "humidity": 39.6
-  },
-  {
-    "timestamp": "2026-11-02T02:17:50.911353+00:00",
-    "temperature": 21.3,
-    "temperature_c": 21.3,
-    "unit": "C",
-    "humidity": 39.0
-  },
-  {
-    "timestamp": "2026-11-02T09:48:52.884434+00:00",
-    "temperature": 20.3,
-    "temperature_c": 20.3,
-    "unit": "C",
-    "humidity": 44.3
-  },
-  {
     "timestamp": "2026-11-02T20:01:22.118706+00:00",
     "temperature": 21.3,
     "temperature_c": 21.3,
@@ -719,5 +698,12 @@
     "temperature_c": 21.0,
     "unit": "C",
     "humidity": 32.5
+  },
+  {
+    "timestamp": "2026-12-02T16:26:11.709322+00:00",
+    "temperature": 21.6,
+    "temperature_c": 21.6,
+    "unit": "C",
+    "humidity": 31.6
   }
 ]
