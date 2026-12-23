@@ -572,5 +572,12 @@
     "temperature_c": 21.7,
     "unit": "C",
     "humidity": 35.9
+  },
+  {
+    "timestamp": "2026-12-23T22:03:08.225280+00:00",
+    "temperature": 21.2,
+    "temperature_c": 21.2,
+    "unit": "C",
+    "humidity": 37.2
   }
 ]
