@@ -1,12 +1,5 @@
 [
   {
-    "timestamp": "2026-11-29T03:37:36.453308+00:00",
-    "temperature": 20.7,
-    "temperature_c": 20.7,
-    "unit": "C",
-    "humidity": 35.2
-  },
-  {
     "timestamp": "2026-11-29T12:38:38.607922+00:00",
     "temperature": 20.4,
     "temperature_c": 20.4,
@@ -621,5 +614,12 @@
     "temperature_c": 19.7,
     "unit": "C",
     "humidity": 31.9
+  },
+  {
+    "timestamp": "2026-12-29T09:38:14.783805+00:00",
+    "temperature": 21.4,
+    "temperature_c": 21.4,
+    "unit": "C",
+    "humidity": 31.4
   }
 ]
