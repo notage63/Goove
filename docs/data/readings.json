@@ -670,5 +670,12 @@
     "temperature_c": 19.9,
     "unit": "C",
     "humidity": 32.3
+  },
+  {
+    "timestamp": "2027-01-02T10:24:44.371842+00:00",
+    "temperature": 19.4,
+    "temperature_c": 19.4,
+    "unit": "C",
+    "humidity": 32.5
   }
 ]
