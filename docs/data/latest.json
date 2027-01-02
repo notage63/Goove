@@ -1,7 +1,7 @@
 {
-  "timestamp": "2027-01-01T22:45:38.065180+00:00",
-  "temperature": 20.1,
-  "temperature_c": 20.1,
+  "timestamp": "2027-01-02T03:09:24.641761+00:00",
+  "temperature": 19.9,
+  "temperature_c": 19.9,
   "unit": "C",
-  "humidity": 31.9
+  "humidity": 32.3
 }
